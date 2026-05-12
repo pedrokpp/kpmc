@@ -1,0 +1,7 @@
+build/
+*.dll
+*.o
+*.obj
+*.pdb
+*.ilk
+*.log
